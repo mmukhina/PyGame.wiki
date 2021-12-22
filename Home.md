@@ -1,1 +1,2 @@
-Welcome to the PyGame wiki!
+Карта - 9000/7000
+Игрок - 50/50
